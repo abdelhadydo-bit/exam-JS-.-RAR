@@ -1,0 +1,62 @@
+body{
+background-color: #000;
+}
+
+.side-nav {
+  width: 100px;
+  height: 100vh;
+  background: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px 15px;
+  transition: 0.5s;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+h2,h4,h5,h3{
+  color: #fff;
+}
+span .t{
+  color: #fff;
+}
+
+p{
+  color: #fff;
+}
+
+.logo {
+  width: 45px;
+}
+
+.menu-icon {
+  /* padding-top:200px; */
+  font-size: 40px;
+  cursor: pointer;
+  color: black;
+}
+
+.links li {
+  list-style: none;
+  margin: 15px 0;
+  font-size: 20px;
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: 0.3s ease;
+  cursor: pointer;
+  color: black;
+}
+
+.links li.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.menu-bottom i {
+  margin: 5px;
+  color: black;
+  cursor: pointer;
+}

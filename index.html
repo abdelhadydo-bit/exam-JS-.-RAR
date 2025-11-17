@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document.js</title>
+    <link rel="stylesheet" href="./BotsTrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <!-- ==================== Side Menu ==================== -->
+    <div id="sideMenu" class="side-nav">
+      <div class="menu-header">
+        <img src="imges/imgi_1_logo.png" class="logo" />
+        <!-- <i
+          id="closeMenu"
+          class="fa-solid open-close-icon fa-2x fa-align-justify"
+        ></i> -->
+        <i id="openMenu" class="fa-solid fa-bars menu-icon"></i>
+      </div>
+
+      <ul class="links">
+        <li onclick="openSearch()">Search</li>
+        <li onclick="getCategories()">Categories</li>
+        <li onclick="getAreas()">Area</li>
+        <li onclick="getIngredients()">Ingredients</li>
+        <li onclick="openContact()">Contact Us</li>
+      </ul>
+    </div>
+
+    <!-- ==================== Main Container ==================== -->
+    <div class="container py-5" id="mainData">
+      <!-- Meals will be loaded here -->
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js   "></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
